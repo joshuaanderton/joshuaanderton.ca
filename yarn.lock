@@ -347,9 +347,9 @@
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
 
-"@polarizetech/polarize-ui@github:polarizetech/polarize-ui#v0.9.7":
-  version "0.9.7"
-  resolved "https://codeload.github.com/polarizetech/polarize-ui/tar.gz/64183d3732faa2d00498caba3ed794e2ffa29b4f"
+"@polarizetech/polarize-ui@github:polarizetech/polarize-ui#v0.9.8":
+  version "0.9.8"
+  resolved "https://codeload.github.com/polarizetech/polarize-ui/tar.gz/aba0c38412442cdd474f75c87b38a7019b369851"
   dependencies:
     "@visx/axis" "^4.0.0"
     "@visx/curve" "^4.0.0"
@@ -365,9 +365,9 @@
     radix-ui "^1.6.7"
     tailwind-merge "^3.7.0"
 
-"@polarizetech/polarize-ui@github:polarizetech/polarize-ui#v0.9.8":
-  version "0.9.8"
-  resolved "https://codeload.github.com/polarizetech/polarize-ui/tar.gz/aba0c38412442cdd474f75c87b38a7019b369851"
+"@polarizetech/polarize-ui@github:polarizetech/polarize-ui#v0.9.9":
+  version "0.9.9"
+  resolved "https://codeload.github.com/polarizetech/polarize-ui/tar.gz/5c64db3ab073596a01161f7d15b26ee5d5bf0116"
   dependencies:
     "@visx/axis" "^4.0.0"
     "@visx/curve" "^4.0.0"
